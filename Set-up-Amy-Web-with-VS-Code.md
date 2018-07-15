@@ -11,4 +11,5 @@
 3. Run the projekt with `ng serve ` inside the directory containing the Amy-Web project
 4. Open `http://localhost:4200/` inside the Browser of your choice and your good to go!
 
-
+# Set up communication with [amy](https://github.com/AmyAssist/Amy)
+Change the allowed origin [here](https://github.com/AmyAssist/Amy/blob/dev/http-server/src/main/java/de/unistuttgart/iaas/amyassist/amy/httpserver/cors/CORSFilter.java#L52) to `http://localhost:4200`
