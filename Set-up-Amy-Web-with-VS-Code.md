@@ -7,7 +7,7 @@
 4. Install the angular dev kit with `npm install @angular-devkit/build-angular`
 
 # Run the project  
-1. Clone this project in your desired directory and open it inside of VS Code as a Workspace
+1. Clone this project in your desired directory and add the folder to your VS Code workspace
 2. Run the projekt with `ng serve ` inside the directory containing the Amy-Web project
 3. Open `http://localhost:4200/` inside the Browser of your choice and your good to go!
 
