@@ -12,7 +12,7 @@ The plugin itself contains 4 folders for:
 # Tasks of the individual parts
 ## components
 Components are the key piece of the plugin. They display the information and take care of the functions of the UI.
-More in the official angular documentation [here](https://angular.io/guide/architecture-components).
+More in the official angular documentation [here](https://angular.io/guide/architecture-components).<br>
 Components are created with this command:<br>
 `ng generate component Plugins/newPlugin/Components/[name]`<br>
 
@@ -27,7 +27,7 @@ In addition, the object must be imported in all files in which it is used, e.g.:
 `import { anyName } from '../../Objects/anyName';`<br>
 
 ## services
-Services are used to provide data to components. All methods that are not used for data display should be swapped out to services. Read more in the official Angular-documentation [here](https://angular.io/guide/architecture-services).
+Services are used to provide data to components. All methods that are not used for data display should be swapped out to services. Read more in the official Angular-documentation [here](https://angular.io/guide/architecture-services).<br>
 Services are created with this command:<br>
 `ng generate service Plugins/newPlugin/Services/[name]`<br>
 A service consists of 2 files, the service itself and the test file (recognizable by the .spec.ts extension). To use services in a component, they must be imported (e.g.):<br>
