@@ -37,3 +37,5 @@ And declared in the constructor:<br>
 
 ## Modules
 Modules are used to encapsulate functions that belong together. For example, you can collect imports of a library or separate components/services that belong together from the rest of the application. You can read more about Modules in the official Angular documentation [here](https://angular.io/guide/architecture-modules).<br>
+Plugins should have a module in which all associated components, services and other modules can interact encapsulated with each other.
+Thus it should be possible to insert a plugin as a module into the WebApp without having to make major changes in the core of the WebApp.
